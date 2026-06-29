@@ -1,0 +1,16 @@
+# Compiled Java files
+bin/
+*.class
+
+# Database
+libraryDB/
+derby.log
+
+# Eclipse settings
+.settings/
+
+# Windows
+Thumbs.db
+
+# Mac
+.DS_Store
